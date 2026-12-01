@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-01",
   "apps": [
     {
       "dir": "amp",
@@ -1195,35 +1195,35 @@
       "dir": "sqlittle",
       "title": "SQLittle",
       "id": "art.tarwin.sqlittle",
-      "version": "0.1.7",
+      "version": "0.2.0",
       "app": "SQLittle.app",
-      "category": "api",
-      "tagline": "A little SQLite browser",
-      "desc": "Double-click a `.db` in Finder and browse it — tables, lazy pagination, a ⌘↩ query box. Vue 3 + PrimeVue.",
-      "dmg": "sqlittle-0.1.7-macos-arm64.dmg",
-      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-macos-arm64.dmg",
-      "bytes": 5079321,
-      "size": "4.8 MB",
-      "sha256": "56dc46070a38bb48122208fb6a2f72a196ddf8e2fef79492c8179b11c175e3a6",
-      "screenshot": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/_images/sqlittle.webp",
+      "category": "useful",
+      "tagline": "A SQLite browser and editor",
+      "desc": "Open any `.db` and browse it in a virtualised grid that scrolls a million rows like ten, with filters, search and foreign keys you can follow. Edits are **staged until you press Save**, then written in one transaction, with undo and spreadsheet paste. A SQL editor with schema-aware completion, a result tab per statement and query plans; a table designer that rebuilds what `ALTER TABLE` can't; column statistics, an ER diagram, CSV import, export to seven formats, and maintenance. On macOS 26, **Ask AI** writes and explains SQL with Apple's on-device model: nothing leaves the Mac. There's a [user guide](https://apps.tarwin.art/sqlittle/docs/). Source on [GitHub](https://github.com/tarwin/sqlittle).",
+      "dmg": "sqlittle-0.2.0-macos-arm64.dmg",
+      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-arm64.dmg",
+      "bytes": 5452168,
+      "size": "5.2 MB",
+      "sha256": "6caf63e67029e0175fb8a8278e76b97d64a35a17f4327715973d8f85d9ed6f32",
+      "screenshot": "https://apps.tarwin.art/sqlittle/shots/edits.webp",
       "icon": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/shelf/src/frontend/icons/sqlittle.png",
-      "readme": "https://github.com/tarwin/tinyjsapp-examples/tree/main/sqlittle",
+      "readme": "https://apps.tarwin.art/sqlittle/",
       "mac": {
         "arm64": {
-          "version": "0.1.7",
-          "dmg": "sqlittle-0.1.7-macos-arm64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-macos-arm64.dmg",
-          "bytes": 5079321,
-          "size": "4.8 MB",
-          "sha256": "56dc46070a38bb48122208fb6a2f72a196ddf8e2fef79492c8179b11c175e3a6"
+          "version": "0.2.0",
+          "dmg": "sqlittle-0.2.0-macos-arm64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-arm64.dmg",
+          "bytes": 5452168,
+          "size": "5.2 MB",
+          "sha256": "6caf63e67029e0175fb8a8278e76b97d64a35a17f4327715973d8f85d9ed6f32"
         },
         "x86_64": {
-          "version": "0.1.7",
-          "dmg": "sqlittle-0.1.7-macos-x86_64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-macos-x86_64.dmg",
-          "bytes": 5344957,
-          "size": "5.1 MB",
-          "sha256": "1b13578c7e48472f1e1eac8de7bda67e02ea123b489310da0b67a37754a9caa2"
+          "version": "0.2.0",
+          "dmg": "sqlittle-0.2.0-macos-x86_64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-x86_64.dmg",
+          "bytes": 5734247,
+          "size": "5.5 MB",
+          "sha256": "fc5fd0433671e323d3cb96f7133a98a93ea7a4241affcec4fc5ba3827515fb8a"
         }
       },
       "platforms": [
@@ -1232,34 +1232,35 @@
         "windows"
       ],
       "win": {
-        "version": "0.1.8",
-        "zip": "sqlittle-0.1.8-win.zip",
-        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.8/sqlittle-0.1.8-win.zip",
-        "bytes": 4537407,
-        "size": "4.3 MB",
-        "sha256": "61e85c7ddf09af1237c21a5ee65ece1f4b0762e822847a917650863f5f529f18",
+        "version": "0.2.0",
+        "zip": "sqlittle-0.2.0-win.zip",
+        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-win.zip",
+        "bytes": 4645144,
+        "size": "4.4 MB",
+        "sha256": "31dfe253454b3137347d169d93e9764f05f9c6ca07283a188eacd7588449ea90",
         "folder": "sqlittle",
         "exe": "sqlittle.exe"
       },
       "linux": {
-        "version": "0.1.7",
+        "version": "0.2.0",
         "folder": "sqlittle",
         "bin": "sqlittle",
         "arm64": {
-          "tarball": "sqlittle-0.1.7-linux-arm64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-linux-arm64.tar.gz",
-          "bytes": 5319863,
-          "size": "5.1 MB",
-          "sha256": "b4694521c9cb9523875846f49e93d79f897c8d833d20307656a6f280206e0463"
+          "tarball": "sqlittle-0.2.0-linux-arm64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-linux-arm64.tar.gz",
+          "bytes": 6037988,
+          "size": "5.8 MB",
+          "sha256": "1c52958276a2af199e6ff6431c64011ae6c020d5e55805061a693a6a4feff8ba"
         },
         "x86_64": {
-          "tarball": "sqlittle-0.1.7-linux-x86_64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-linux-x86_64.tar.gz",
-          "bytes": 5431477,
-          "size": "5.2 MB",
-          "sha256": "1c341da689a46c67e2474d704ab86232f3c0f164b4ddc546fd22f1ac19dba386"
+          "tarball": "sqlittle-0.2.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-linux-x86_64.tar.gz",
+          "bytes": 6164082,
+          "size": "5.9 MB",
+          "sha256": "39140da3d32f80427506230af330014c3283399b22a794c0856734a2f9280bda"
         }
-      }
+      },
+      "external": true
     },
     {
       "dir": "till",
