@@ -257,17 +257,17 @@ Live `ps` and `lsof` tables with sorting, filtering, and kill buttons — built 
 
 **⬇ Download:** macOS [Apple Silicon](https://github.com/tarwin/tinyjsapp-examples/releases/download/procsy-v0.1.7/procsy-0.1.7-macos-arm64.dmg) / [Intel](https://github.com/tarwin/tinyjsapp-examples/releases/download/procsy-v0.1.7/procsy-0.1.7-macos-x86_64.dmg) **(4.6 MB, signed & notarized)** · Windows [procsy-0.1.8-win.zip](https://github.com/tarwin/tinyjsapp-examples/releases/download/procsy-v0.1.8/procsy-0.1.8-win.zip) **(4.1 MB)** · Linux [procsy-0.1.7-linux (x86_64)](https://github.com/tarwin/tinyjsapp-examples/releases/download/procsy-v0.1.7/procsy-0.1.7-linux-x86_64.tar.gz) / [(arm64)](https://github.com/tarwin/tinyjsapp-examples/releases/download/procsy-v0.1.7/procsy-0.1.7-linux-arm64.tar.gz) **(4.9 MB)**
 
-### **[sqlittle](sqlittle/)**
+### **[SQLittle](https://github.com/tarwin/sqlittle)** ↗
 
-#### A little SQLite browser
+#### A SQLite browser and editor
 
-<img src="sqlittle/icon.png" alt="sqlittle icon" height="64" style="float: left; margin-right: 24px;">
+<img src="shelf/src/frontend/icons/sqlittle.png" alt="sqlittle icon" height="64" style="float: left; margin-right: 24px;">
 
 <img src="_images/sqlittle.webp" alt="sqlittle screenshot" height="200">
 
-Double-click a `.db` in Finder and browse it — tables, lazy pagination, a ⌘↩ query box. Vue 3 + PrimeVue.
+Grew out of this repo; it lives in [tarwin/sqlittle](https://github.com/tarwin/sqlittle) now. Browse million-row tables, stage edits and save them in one transaction, write SQL with completions, design tables, import CSV, draw the schema.
 
-**⬇ Download:** macOS [Apple Silicon](https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-macos-arm64.dmg) / [Intel](https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-macos-x86_64.dmg) **(4.8 MB, signed & notarized)** · Windows [sqlittle-0.1.8-win.zip](https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.8/sqlittle-0.1.8-win.zip) **(4.3 MB)** · Linux [sqlittle-0.1.7-linux (x86_64)](https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-linux-x86_64.tar.gz) / [(arm64)](https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.1.7/sqlittle-0.1.7-linux-arm64.tar.gz) **(5.2 MB)**
+**⬇ Download:** [latest release](https://github.com/tarwin/sqlittle/releases/latest) (macOS, Windows, Linux)
 
 ### **[trolley](trolley/)**
 
