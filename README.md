@@ -55,7 +55,7 @@ Thirteen tabs of live demos: shell, files, HTTP, GPU, WASM, FFI, windows, tray, 
 
 ### **[lookalike](lookalike/)**
 
-#### Lookalike — find the photos that look alike
+#### Find the photos that look alike
 
 <img src="lookalike/assets/icon.png" alt="lookalike icon" height="64" style="float: left; margin-right: 24px;">
 

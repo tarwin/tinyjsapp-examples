@@ -709,7 +709,7 @@ window.CATALOG = {
       "version": "0.1.0",
       "app": "Lookalike.app",
       "category": "api",
-      "tagline": "Lookalike — find the photos that look alike",
+      "tagline": "Find the photos that look alike",
       "desc": "Point it at a folder of photos for \"more like this\", search by colour, and a near-duplicate finder. The index is a real Postgres database with pgvector (PGlite), running in the page and stored on disk through `tiny.files`, with a SQL drawer onto it.",
       "dmg": "lookalike-0.1.0-macos-arm64.dmg",
       "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-arm64.dmg",
@@ -737,6 +737,11 @@ window.CATALOG = {
           "sha256": "add97be1549637ad7dd68f9fdcc756fd2226843933baa3d8c8aecc8675d7fde0"
         }
       },
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "win": {
         "version": "0.1.0",
         "zip": "lookalike-0.1.0-win.zip",
@@ -747,11 +752,6 @@ window.CATALOG = {
         "folder": "lookalike",
         "exe": "lookalike.exe"
       },
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
       "linux": {
         "version": "0.1.0",
         "folder": "lookalike",

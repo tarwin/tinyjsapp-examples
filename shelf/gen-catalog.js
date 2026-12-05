@@ -133,7 +133,8 @@ for (const dir of fs.readdirSync(ROOT).sort()) {
   apps.push(entry);
 
   // 128px icon for the shelf list
-  const src = path.join(ROOT, dir, 'icon.png');
+  // <dir>/icon.png, or tinyjs's default spot, <dir>/assets/icon.png
+  const src = [path.join(ROOT, dir, 'icon.png'), path.join(ROOT, dir, 'assets/icon.png')].find((f) => fs.existsSync(f)) || '';
   const dst = path.join(ROOT, 'shelf/src/frontend/icons', `${dir}.png`);
   if (fs.existsSync(src)) execFileSync('sips', ['-z', '128', '128', src, '--out', dst], { stdio: 'ignore' });
   else console.log(`no icon for ${dir}`);
