@@ -1,0 +1,3 @@
+node_modules/
+# copied out of node_modules by `npm install` (scripts/vendor-pglite.mjs)
+src/frontend/vendor/

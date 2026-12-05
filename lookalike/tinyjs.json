@@ -1,0 +1,10 @@
+{
+  "name": "lookalike",
+  "title": "Lookalike",
+  "id": "art.tarwin.lookalike",
+  "version": "0.1.0",
+  "size": "1180x780",
+  "minSize": "760x520",
+  "pageOrigin": "app",
+  "windowPlacement": true
+}

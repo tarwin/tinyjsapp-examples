@@ -1,0 +1,13 @@
+{
+  "name": "lookalike",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Find photos that look alike: PGlite + pgvector on real files, through tiny.files",
+  "scripts": {
+    "postinstall": "node scripts/vendor-pglite.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.3.16"
+  }
+}

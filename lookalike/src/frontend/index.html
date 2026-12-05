@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lookalike</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="brand"><span class="mark" aria-hidden="true"></span>Lookalike</div>
+    <button id="folder" class="folder" hidden title="Choose another folder">
+      <span class="folder-name"></span><span class="chev" aria-hidden="true">⌄</span>
+    </button>
+    <nav id="tabs" class="tabs" hidden>
+      <button data-view="recent" class="on">Recent</button>
+      <button data-view="dupes">Near-duplicates</button>
+    </nav>
+    <div id="colours" class="colours" hidden>
+      <span class="label">Colour</span>
+      <div class="swatches"></div>
+      <label class="pick" title="Any colour"><input type="color" value="#2f7fd6"></label>
+    </div>
+    <button id="sqlBtn" class="ghost" hidden>SQL</button>
+  </header>
+
+  <section id="welcome" class="welcome" hidden>
+    <div class="welcome-card">
+      <div class="stack" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h1>Find the photos that look alike</h1>
+      <p>Point Lookalike at a folder of pictures. It reads them, but it never changes them. It builds an index of
+        colour and composition in a real Postgres database with pgvector, on your disk.</p>
+      <button id="choose" class="primary">Choose a folder…</button>
+    </div>
+  </section>
+
+  <main id="main" hidden>
+    <div class="results">
+      <div id="heading" class="heading"></div>
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty" hidden></div>
+    </div>
+    <aside id="detail" class="detail" hidden>
+      <button class="close ghost" title="Close (Esc)">✕</button>
+      <div class="hero"><img alt=""></div>
+      <div class="meta">
+        <h2 class="name"></h2>
+        <div class="where"></div>
+        <div class="facts"></div>
+        <div class="pal"></div>
+        <div class="actions">
+          <button class="primary like">More like this</button>
+          <button class="ghost reveal">Show in Finder</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <section id="sql" class="sql" hidden>
+    <div class="sql-head">
+      <span>SQL: your database, on your disk</span>
+      <div class="examples"></div>
+      <button class="ghost run">Run ⌘↵</button>
+      <button class="ghost close">✕</button>
+    </div>
+    <textarea spellcheck="false"></textarea>
+    <div class="sql-out"></div>
+  </section>
+
+  <footer class="status">
+    <div id="progress" class="progress" hidden><div class="fill"></div><span class="text"></span></div>
+    <span id="stats"></span>
+    <span id="engine" class="dim"></span>
+    <span id="timing" class="dim"></span>
+  </footer>
+</body>
+</html>
