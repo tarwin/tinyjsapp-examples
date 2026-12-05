@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-05",
   "apps": [
     {
       "dir": "amp",
@@ -702,6 +702,42 @@
       }
     },
     {
+      "dir": "lookalike",
+      "title": "Lookalike",
+      "id": "art.tarwin.lookalike",
+      "version": "0.1.0",
+      "app": "Lookalike.app",
+      "category": "api",
+      "tagline": "Lookalike — find the photos that look alike",
+      "desc": "Point it at a folder of photos for \"more like this\", search by colour, and a near-duplicate finder. The index is a real Postgres database with pgvector (PGlite), running in the page and stored on disk through `tiny.files`, with a SQL drawer onto it.",
+      "dmg": "lookalike-0.1.0-macos-arm64.dmg",
+      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-arm64.dmg",
+      "bytes": 9593560,
+      "size": "9.1 MB",
+      "sha256": "6648bf6450ba08f9933e6add64d8aa8e09aa018a47f0c7d08d18b654161fc06f",
+      "screenshot": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/_images/lookalike.webp",
+      "icon": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/shelf/src/frontend/icons/lookalike.png",
+      "readme": "https://github.com/tarwin/tinyjsapp-examples/tree/main/lookalike",
+      "mac": {
+        "arm64": {
+          "version": "0.1.0",
+          "dmg": "lookalike-0.1.0-macos-arm64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-arm64.dmg",
+          "bytes": 9593560,
+          "size": "9.1 MB",
+          "sha256": "6648bf6450ba08f9933e6add64d8aa8e09aa018a47f0c7d08d18b654161fc06f"
+        },
+        "x86_64": {
+          "version": "0.1.0",
+          "dmg": "lookalike-0.1.0-macos-x86_64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-x86_64.dmg",
+          "bytes": 9883474,
+          "size": "9.4 MB",
+          "sha256": "add97be1549637ad7dd68f9fdcc756fd2226843933baa3d8c8aecc8675d7fde0"
+        }
+      }
+    },
+    {
       "dir": "lumber",
       "title": "Lumber",
       "id": "art.tarwin.lumber",
@@ -1192,77 +1228,6 @@
       }
     },
     {
-      "dir": "sqlittle",
-      "title": "SQLittle",
-      "id": "art.tarwin.sqlittle",
-      "version": "0.2.0",
-      "app": "SQLittle.app",
-      "category": "useful",
-      "tagline": "A SQLite browser and editor",
-      "desc": "Open any `.db` and browse it in a virtualised grid that scrolls a million rows like ten, with filters, search and foreign keys you can follow. Edits are **staged until you press Save**, then written in one transaction, with undo and spreadsheet paste. A SQL editor with schema-aware completion, a result tab per statement and query plans; a table designer that rebuilds what `ALTER TABLE` can't; column statistics, an ER diagram, CSV import, export to seven formats, and maintenance. On macOS 26, **Ask AI** writes and explains SQL with Apple's on-device model: nothing leaves the Mac. There's a [user guide](https://apps.tarwin.art/sqlittle/docs/). Source on [GitHub](https://github.com/tarwin/sqlittle).",
-      "dmg": "sqlittle-0.2.0-macos-arm64.dmg",
-      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-arm64.dmg",
-      "bytes": 5452168,
-      "size": "5.2 MB",
-      "sha256": "6caf63e67029e0175fb8a8278e76b97d64a35a17f4327715973d8f85d9ed6f32",
-      "screenshot": "https://apps.tarwin.art/sqlittle/shots/edits.webp",
-      "icon": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/shelf/src/frontend/icons/sqlittle.png",
-      "readme": "https://apps.tarwin.art/sqlittle/",
-      "mac": {
-        "arm64": {
-          "version": "0.2.0",
-          "dmg": "sqlittle-0.2.0-macos-arm64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-arm64.dmg",
-          "bytes": 5452168,
-          "size": "5.2 MB",
-          "sha256": "6caf63e67029e0175fb8a8278e76b97d64a35a17f4327715973d8f85d9ed6f32"
-        },
-        "x86_64": {
-          "version": "0.2.0",
-          "dmg": "sqlittle-0.2.0-macos-x86_64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-x86_64.dmg",
-          "bytes": 5734247,
-          "size": "5.5 MB",
-          "sha256": "fc5fd0433671e323d3cb96f7133a98a93ea7a4241affcec4fc5ba3827515fb8a"
-        }
-      },
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "win": {
-        "version": "0.2.0",
-        "zip": "sqlittle-0.2.0-win.zip",
-        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-win.zip",
-        "bytes": 4645144,
-        "size": "4.4 MB",
-        "sha256": "31dfe253454b3137347d169d93e9764f05f9c6ca07283a188eacd7588449ea90",
-        "folder": "sqlittle",
-        "exe": "sqlittle.exe"
-      },
-      "linux": {
-        "version": "0.2.0",
-        "folder": "sqlittle",
-        "bin": "sqlittle",
-        "arm64": {
-          "tarball": "sqlittle-0.2.0-linux-arm64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-linux-arm64.tar.gz",
-          "bytes": 6037988,
-          "size": "5.8 MB",
-          "sha256": "1c52958276a2af199e6ff6431c64011ae6c020d5e55805061a693a6a4feff8ba"
-        },
-        "x86_64": {
-          "tarball": "sqlittle-0.2.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-linux-x86_64.tar.gz",
-          "bytes": 6164082,
-          "size": "5.9 MB",
-          "sha256": "39140da3d32f80427506230af330014c3283399b22a794c0856734a2f9280bda"
-        }
-      },
-      "external": true
-    },
-    {
       "dir": "till",
       "title": "Till",
       "id": "art.tarwin.till",
@@ -1681,6 +1646,77 @@
           "sha256": "4ab76dcda4b150318f4c8fbc4f6b368454eafd1228797bb0fe29c5a29602cf4f"
         }
       }
+    },
+    {
+      "dir": "sqlittle",
+      "title": "SQLittle",
+      "id": "art.tarwin.sqlittle",
+      "version": "0.2.0",
+      "app": "SQLittle.app",
+      "category": "useful",
+      "tagline": "A SQLite browser and editor",
+      "desc": "Open any `.db` and browse it in a virtualised grid that scrolls a million rows like ten, with filters, search and foreign keys you can follow. Edits are **staged until you press Save**, then written in one transaction, with undo and spreadsheet paste. A SQL editor with schema-aware completion, a result tab per statement and query plans; a table designer that rebuilds what `ALTER TABLE` can't; column statistics, an ER diagram, CSV import, export to seven formats, and maintenance. On macOS 26, **Ask AI** writes and explains SQL with Apple's on-device model: nothing leaves the Mac. There's a [user guide](https://apps.tarwin.art/sqlittle/docs/). Source on [GitHub](https://github.com/tarwin/sqlittle).",
+      "dmg": "sqlittle-0.2.0-macos-arm64.dmg",
+      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-arm64.dmg",
+      "bytes": 5452168,
+      "size": "5.2 MB",
+      "sha256": "6caf63e67029e0175fb8a8278e76b97d64a35a17f4327715973d8f85d9ed6f32",
+      "screenshot": "https://apps.tarwin.art/sqlittle/shots/edits.webp",
+      "icon": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/shelf/src/frontend/icons/sqlittle.png",
+      "readme": "https://apps.tarwin.art/sqlittle/",
+      "mac": {
+        "arm64": {
+          "version": "0.2.0",
+          "dmg": "sqlittle-0.2.0-macos-arm64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-arm64.dmg",
+          "bytes": 5452168,
+          "size": "5.2 MB",
+          "sha256": "6caf63e67029e0175fb8a8278e76b97d64a35a17f4327715973d8f85d9ed6f32"
+        },
+        "x86_64": {
+          "version": "0.2.0",
+          "dmg": "sqlittle-0.2.0-macos-x86_64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-macos-x86_64.dmg",
+          "bytes": 5734247,
+          "size": "5.5 MB",
+          "sha256": "fc5fd0433671e323d3cb96f7133a98a93ea7a4241affcec4fc5ba3827515fb8a"
+        }
+      },
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "win": {
+        "version": "0.2.0",
+        "zip": "sqlittle-0.2.0-win.zip",
+        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-win.zip",
+        "bytes": 4645144,
+        "size": "4.4 MB",
+        "sha256": "31dfe253454b3137347d169d93e9764f05f9c6ca07283a188eacd7588449ea90",
+        "folder": "sqlittle",
+        "exe": "sqlittle.exe"
+      },
+      "linux": {
+        "version": "0.2.0",
+        "folder": "sqlittle",
+        "bin": "sqlittle",
+        "arm64": {
+          "tarball": "sqlittle-0.2.0-linux-arm64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-linux-arm64.tar.gz",
+          "bytes": 6037988,
+          "size": "5.8 MB",
+          "sha256": "1c52958276a2af199e6ff6431c64011ae6c020d5e55805061a693a6a4feff8ba"
+        },
+        "x86_64": {
+          "tarball": "sqlittle-0.2.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/sqlittle-v0.2.0/sqlittle-0.2.0-linux-x86_64.tar.gz",
+          "bytes": 6164082,
+          "size": "5.9 MB",
+          "sha256": "39140da3d32f80427506230af330014c3283399b22a794c0856734a2f9280bda"
+        }
+      },
+      "external": true
     },
     {
       "dir": "nib",

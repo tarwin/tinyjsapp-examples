@@ -4,7 +4,7 @@
 
 <img src="../_images/lookalike.webp" alt="lookalike screenshot" width="640">
 
-**⬇ Download:** macOS [Apple Silicon](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-arm64.dmg) / [Intel](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-x86_64.dmg) **(0.0 MB)** — prebuilt, signed & notarized; open and drag to Applications.
+**⬇ Download:** macOS [Apple Silicon](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-arm64.dmg) / [Intel](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-x86_64.dmg) **(9.1 MB)** — prebuilt, signed & notarized; open and drag to Applications.
 
 Point it at a folder of photos and it finds the ones that look alike: more
 like this, search by colour, and a near-duplicate finder. The index is a real
