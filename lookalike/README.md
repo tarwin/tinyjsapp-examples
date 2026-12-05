@@ -6,7 +6,7 @@ Postgres database with pgvector, running in the page and stored on your disk.
 
 It's the example for `tiny.files`, tinyjs's version of the browser's File
 System API on real files (docs: tinyjs.app/docs/files). Needs a tinyjs with
-`tiny.files` (macOS today; Windows and Linux in progress).
+`tiny.files` (macOS, Windows and Linux).
 
 ```sh
 npm install        # fetches PGlite and copies its browser files into src/frontend/vendor/
