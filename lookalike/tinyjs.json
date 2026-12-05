@@ -3,6 +3,11 @@
   "title": "Lookalike",
   "id": "art.tarwin.lookalike",
   "version": "0.1.0",
+  "minTinyjsVersion": "0.80.0",
+  "update": {
+    "url": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/_builds/lookalike/manifest.json",
+    "auto": "daily"
+  },
   "size": "1180x780",
   "minSize": "760x520",
   "pageOrigin": "app",

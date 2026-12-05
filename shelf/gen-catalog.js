@@ -36,7 +36,7 @@ const CATEGORY = {
   trolley: 'ux', till: 'ux', beam: 'ux',
   boo: 'toy', coo3d: 'toy', kraa: 'toy', kraa3d: 'toy', treez: 'toy',
   cheese: 'api', deja: 'api', hush: 'api', lumber: 'api', presto: 'api',
-  procsy: 'api', sqlittle: 'api', 'kitchen-sink': 'api', tinyslaq: 'api',
+  procsy: 'api', sqlittle: 'api', lookalike: 'api', 'kitchen-sink': 'api', tinyslaq: 'api',
 };
 
 const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');

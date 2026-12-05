@@ -53,6 +53,18 @@ Thirteen tabs of live demos: shell, files, HTTP, GPU, WASM, FFI, windows, tray, 
 
 **⬇ Download:** macOS [Apple Silicon](https://github.com/tarwin/tinyjsapp-examples/releases/download/kitchen-sink-v0.23.0/kitchen-sink-0.23.0-macos-arm64.dmg) / [Intel](https://github.com/tarwin/tinyjsapp-examples/releases/download/kitchen-sink-v0.23.0/kitchen-sink-0.23.0-macos-x86_64.dmg) **(5.9 MB, signed & notarized)** · Windows [kitchen-sink-0.23.0-win.zip](https://github.com/tarwin/tinyjsapp-examples/releases/download/kitchen-sink-v0.23.0/kitchen-sink-0.23.0-win.zip) **(5.1 MB)** · Linux [kitchen-sink-0.23.0-linux (x86_64)](https://github.com/tarwin/tinyjsapp-examples/releases/download/kitchen-sink-v0.23.0/kitchen-sink-0.23.0-linux-x86_64.tar.gz) / [(arm64)](https://github.com/tarwin/tinyjsapp-examples/releases/download/kitchen-sink-v0.23.0/kitchen-sink-0.23.0-linux-arm64.tar.gz) **(6.6 MB)**
 
+### **[lookalike](lookalike/)**
+
+#### Lookalike — find the photos that look alike
+
+<img src="lookalike/assets/icon.png" alt="lookalike icon" height="64" style="float: left; margin-right: 24px;">
+
+<img src="_images/lookalike.webp" alt="lookalike screenshot" height="200">
+
+Point it at a folder of photos for "more like this", search by colour, and a near-duplicate finder. The index is a real Postgres database with pgvector (PGlite), running in the page and stored on disk through `tiny.files`, with a SQL drawer onto it.
+
+**⬇ Download:** macOS [Apple Silicon](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-arm64.dmg) / [Intel](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-x86_64.dmg) **(0.0 MB, signed & notarized)** · Windows [lookalike-0.1.0-win.zip](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-win.zip) **(0.0 MB)** · Linux [lookalike-0.1.0-linux (x86_64)](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-linux-x86_64.tar.gz) / [(arm64)](https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-linux-arm64.tar.gz) **(0.0 MB)**
+
 ### **[tinyslaq](tinyslaq/)**
 
 #### A Slack-style chat clone
