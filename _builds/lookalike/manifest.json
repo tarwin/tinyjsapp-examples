@@ -14,5 +14,11 @@
       "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-macos-x86_64.zip",
       "sha256": "49f8563d1a7fdda4a2229d1c9edf81f0cb39180136083d850b456d90ed0511e3"
     }
+  },
+  "win": {
+    "version": "0.1.0",
+    "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-win.zip",
+    "sha256": "1a829409ad64c7b6fba83e551c675e3a78d4aac03a0ec9a63ce3d9d30289fcbc",
+    "notes": "First release: find photos that look alike, on Postgres + pgvector in the page (tinyjs 0.80.0, tiny.files)."
   }
 }

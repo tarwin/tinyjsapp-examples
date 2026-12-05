@@ -735,7 +735,21 @@
           "size": "9.4 MB",
           "sha256": "add97be1549637ad7dd68f9fdcc756fd2226843933baa3d8c8aecc8675d7fde0"
         }
-      }
+      },
+      "win": {
+        "version": "0.1.0",
+        "zip": "lookalike-0.1.0-win.zip",
+        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-win.zip",
+        "bytes": 8324068,
+        "size": "7.9 MB",
+        "sha256": "1a829409ad64c7b6fba83e551c675e3a78d4aac03a0ec9a63ce3d9d30289fcbc",
+        "folder": "lookalike",
+        "exe": "lookalike.exe"
+      },
+      "platforms": [
+        "macos",
+        "windows"
+      ]
     },
     {
       "dir": "lumber",
