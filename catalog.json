@@ -747,9 +747,29 @@
         "exe": "lookalike.exe"
       },
       "platforms": [
+        "linux",
         "macos",
         "windows"
-      ]
+      ],
+      "linux": {
+        "version": "0.1.0",
+        "folder": "lookalike",
+        "bin": "lookalike",
+        "arm64": {
+          "tarball": "lookalike-0.1.0-linux-arm64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-linux-arm64.tar.gz",
+          "bytes": 9518629,
+          "size": "9.1 MB",
+          "sha256": "d864758559723927205118230b756216a95b8962bc092ab340bb20178877d6b1"
+        },
+        "x86_64": {
+          "tarball": "lookalike-0.1.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/lookalike-v0.1.0/lookalike-0.1.0-linux-x86_64.tar.gz",
+          "bytes": 9650339,
+          "size": "9.2 MB",
+          "sha256": "92dfc8da454f8cf3323ef6ad4b61c533b128210cb1a61a02d9f97462e8129893"
+        }
+      }
     },
     {
       "dir": "lumber",
