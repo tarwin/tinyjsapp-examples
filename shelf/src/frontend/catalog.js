@@ -1,6 +1,6 @@
 // bundled fallback — regenerate with scripts in repo (gen-catalog)
 window.CATALOG = {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "apps": [
     {
       "dir": "amp",
@@ -1899,35 +1899,35 @@ window.CATALOG = {
       "dir": "tiny-time",
       "title": "Tiny Time",
       "id": "art.tarwin.tinytime",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "app": "Tiny Time.app",
       "category": "useful",
       "tagline": "A time tracker that lives in your menu bar, local only",
       "desc": "Start and stop a timer from the **menu bar**, or drop down a small popover to see your day and log time, and tear it off into its own window when you want it to stay. Track time against **clients, projects and tasks** with hourly rates, then open the dashboard for a weekly timesheet, **reports with charts**, a billing summary that applies each client's currency, discount, tax and payment terms, and CSV export. Idle detection, global shortcuts, light and dark, and any accent color. With no window open there's no web view running at all, so it uses about **26 MB**. Everything stays in one SQLite file on your Mac, with no account and nothing in the cloud. There's a [user guide](https://apps.tarwin.art/tiny-time/docs/).",
-      "dmg": "tiny-time-0.5.0-macos-arm64.dmg",
-      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.5.0/tiny-time-0.5.0-macos-arm64.dmg",
-      "bytes": 4781116,
-      "size": "4.6 MB",
-      "sha256": "3f8a1ca7b8e141ca35ea6c54f59412a81fb23bad3621f9294de59260f0449f76",
+      "dmg": "tiny-time-0.6.0-macos-arm64.dmg",
+      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.0/tiny-time-0.6.0-macos-arm64.dmg",
+      "bytes": 5099348,
+      "size": "4.9 MB",
+      "sha256": "581de427f2cbf1ff17971eba2ff5e4ec62c74cc43e35c662c1761667b427e39e",
       "screenshot": "https://apps.tarwin.art/tiny-time/shots/popover.webp",
       "icon": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/shelf/src/frontend/icons/tiny-time.png",
       "readme": "https://apps.tarwin.art/tiny-time/",
       "mac": {
         "arm64": {
-          "version": "0.5.0",
-          "dmg": "tiny-time-0.5.0-macos-arm64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.5.0/tiny-time-0.5.0-macos-arm64.dmg",
-          "bytes": 4781116,
-          "size": "4.6 MB",
-          "sha256": "3f8a1ca7b8e141ca35ea6c54f59412a81fb23bad3621f9294de59260f0449f76"
+          "version": "0.6.0",
+          "dmg": "tiny-time-0.6.0-macos-arm64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.0/tiny-time-0.6.0-macos-arm64.dmg",
+          "bytes": 5099348,
+          "size": "4.9 MB",
+          "sha256": "581de427f2cbf1ff17971eba2ff5e4ec62c74cc43e35c662c1761667b427e39e"
         },
         "x86_64": {
-          "version": "0.5.0",
-          "dmg": "tiny-time-0.5.0-macos-x86_64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.5.0/tiny-time-0.5.0-macos-x86_64.dmg",
-          "bytes": 5064822,
-          "size": "4.8 MB",
-          "sha256": "183ff71558b3b2aa598ac7ee7749aa55ddb4a2f14077de5dd77ad76f01955f9d"
+          "version": "0.6.0",
+          "dmg": "tiny-time-0.6.0-macos-x86_64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.0/tiny-time-0.6.0-macos-x86_64.dmg",
+          "bytes": 5387318,
+          "size": "5.1 MB",
+          "sha256": "10a0731e93b7ead359b53c692356268dde08e3ce27cbeea5f1932d321c163d6b"
         }
       },
       "platforms": [
@@ -1936,32 +1936,32 @@ window.CATALOG = {
         "windows"
       ],
       "win": {
-        "version": "0.5.0",
-        "zip": "tiny-time-0.5.0-win.zip",
-        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.5.0/tiny-time-0.5.0-win.zip",
-        "bytes": 3732347,
-        "size": "3.6 MB",
-        "sha256": "19b41a5e9b9fc594d33331949a0f0ffa906e90d47170258e6197f8161204af7d",
+        "version": "0.6.0",
+        "zip": "tiny-time-0.6.0-win.zip",
+        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.0/tiny-time-0.6.0-win.zip",
+        "bytes": 3913122,
+        "size": "3.7 MB",
+        "sha256": "10a7b65c4907ab3bd8008baf957026a76473374fd839e953063fdd494c042513",
         "folder": "tiny-time",
         "exe": "tiny-time.exe"
       },
       "linux": {
-        "version": "0.5.0",
+        "version": "0.6.0",
         "folder": "tiny-time",
         "bin": "tiny-time",
         "arm64": {
-          "tarball": "tiny-time-0.5.0-linux-arm64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.5.0/tiny-time-0.5.0-linux-arm64.tar.gz",
-          "bytes": 4931059,
-          "size": "4.7 MB",
-          "sha256": "4277006b76bed654821fc761f2bd7385b4c0400a1ea0704b3fa2ab8c6139a4d0"
+          "tarball": "tiny-time-0.6.0-linux-arm64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.0/tiny-time-0.6.0-linux-arm64.tar.gz",
+          "bytes": 5112871,
+          "size": "4.9 MB",
+          "sha256": "653fa5efbceeb5053b711310c18e5ad276065b305c458a16eb0e7d72049526e3"
         },
         "x86_64": {
-          "tarball": "tiny-time-0.5.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.5.0/tiny-time-0.5.0-linux-x86_64.tar.gz",
-          "bytes": 5042366,
-          "size": "4.8 MB",
-          "sha256": "8d671b69509b957ae3be42d624ea4416c0aa1619daa6448262844629d4f6e24a"
+          "tarball": "tiny-time-0.6.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.0/tiny-time-0.6.0-linux-x86_64.tar.gz",
+          "bytes": 5226111,
+          "size": "5.0 MB",
+          "sha256": "f35c0992d9eb5ff0516b15fd364d729bb64defbe32e00af568ebe60e393e5c33"
         }
       },
       "external": true
