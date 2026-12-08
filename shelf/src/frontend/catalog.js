@@ -1828,35 +1828,35 @@ window.CATALOG = {
       "dir": "tiny-tally",
       "title": "Tiny Tally",
       "id": "art.tarwin.tiny-tally",
-      "version": "0.18.1",
+      "version": "0.19.0",
       "app": "Tiny Tally.app",
       "category": "useful",
       "tagline": "Books for a small business, kept in one file on your own computer",
       "desc": "Transactions, bank accounts and reconciliation, invoices and quotes with your own templates, bills, recurring entries, budgets, and the reports an accountant asks for: profit & loss, balance sheet, cash flow, plus **GST, BAS and Schedule C** figures for Australia, New Zealand and the US. Import bank CSVs with rules that sort them, open several sets of books in tabs and windows, and keep everything in **one `.tally` file you own**, with no account and nothing in the cloud. There's a [user guide](https://apps.tarwin.art/tiny-tally/docs/).",
-      "dmg": "tiny-tally-0.18.1-macos-arm64.dmg",
-      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.18.1/tiny-tally-0.18.1-macos-arm64.dmg",
-      "bytes": 5161446,
+      "dmg": "tiny-tally-0.19.0-macos-arm64.dmg",
+      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.19.0/tiny-tally-0.19.0-macos-arm64.dmg",
+      "bytes": 5163755,
       "size": "4.9 MB",
-      "sha256": "58b507e30ccf04c7c6a3da6704bc58cae382b1e0c4bdf1e4ff08ca306b3f5437",
+      "sha256": "e3c760aca2ca89aa88e9922db4d70c1a38267310699ca575c80bfcf60b0a409e",
       "screenshot": "https://apps.tarwin.art/tiny-tally/shots/dashboard.webp",
       "icon": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/shelf/src/frontend/icons/tiny-tally.png",
       "readme": "https://apps.tarwin.art/tiny-tally/",
       "mac": {
         "arm64": {
-          "version": "0.18.1",
-          "dmg": "tiny-tally-0.18.1-macos-arm64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.18.1/tiny-tally-0.18.1-macos-arm64.dmg",
-          "bytes": 5161446,
+          "version": "0.19.0",
+          "dmg": "tiny-tally-0.19.0-macos-arm64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.19.0/tiny-tally-0.19.0-macos-arm64.dmg",
+          "bytes": 5163755,
           "size": "4.9 MB",
-          "sha256": "58b507e30ccf04c7c6a3da6704bc58cae382b1e0c4bdf1e4ff08ca306b3f5437"
+          "sha256": "e3c760aca2ca89aa88e9922db4d70c1a38267310699ca575c80bfcf60b0a409e"
         },
         "x86_64": {
-          "version": "0.18.1",
-          "dmg": "tiny-tally-0.18.1-macos-x86_64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.18.1/tiny-tally-0.18.1-macos-x86_64.dmg",
-          "bytes": 5447340,
+          "version": "0.19.0",
+          "dmg": "tiny-tally-0.19.0-macos-x86_64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.19.0/tiny-tally-0.19.0-macos-x86_64.dmg",
+          "bytes": 5449832,
           "size": "5.2 MB",
-          "sha256": "8c3097a95e4545e4cbe1589a07224035cfdf55e87ad81cc80959b3b8270ac252"
+          "sha256": "f921cd28fe06187ccd24505fa2d112c26848172d53453e98f5978949dc1f7eea"
         }
       },
       "platforms": [
@@ -1865,32 +1865,32 @@ window.CATALOG = {
         "windows"
       ],
       "win": {
-        "version": "0.18.1",
-        "zip": "tiny-tally-0.18.1-win.zip",
-        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.18.1/tiny-tally-0.18.1-win.zip",
-        "bytes": 4529298,
+        "version": "0.19.0",
+        "zip": "tiny-tally-0.19.0-win.zip",
+        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.19.0/tiny-tally-0.19.0-win.zip",
+        "bytes": 4532737,
         "size": "4.3 MB",
-        "sha256": "b76af66a89f945c3ac83fda186eafae562c1b909f82ed1948b9ca746d17cb54b",
+        "sha256": "d0913768903af8f2908936126fd3d3a7a7c3651ac9ff3efc5c019b768e24e11f",
         "folder": "tiny-tally",
         "exe": "tiny-tally.exe"
       },
       "linux": {
-        "version": "0.18.1",
+        "version": "0.19.0",
         "folder": "tiny-tally",
         "bin": "tiny-tally",
         "arm64": {
-          "tarball": "tiny-tally-0.18.1-linux-arm64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.18.1/tiny-tally-0.18.1-linux-arm64.tar.gz",
-          "bytes": 5724538,
+          "tarball": "tiny-tally-0.19.0-linux-arm64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.19.0/tiny-tally-0.19.0-linux-arm64.tar.gz",
+          "bytes": 5727472,
           "size": "5.5 MB",
-          "sha256": "7988ee853798e69925c6c2b22cf372c82260fb9e4725641c2f836a50581cd303"
+          "sha256": "45b98441523d21244c07eed1327a41cc8f1e4e523bb5aa04910f2824569f7c78"
         },
         "x86_64": {
-          "tarball": "tiny-tally-0.18.1-linux-x86_64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.18.1/tiny-tally-0.18.1-linux-x86_64.tar.gz",
-          "bytes": 5858086,
+          "tarball": "tiny-tally-0.19.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-tally-v0.19.0/tiny-tally-0.19.0-linux-x86_64.tar.gz",
+          "bytes": 5861484,
           "size": "5.6 MB",
-          "sha256": "99e8d03c5a0c46f46c0229021f2ace10c26a65eed5a68613b96991f00b7484f8"
+          "sha256": "0a167fc0e43ee6ac6a0fc2f1935a2aac5fdeefc863115501d5de8cb47c4dadaa"
         }
       },
       "external": true
