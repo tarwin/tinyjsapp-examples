@@ -1,6 +1,6 @@
 // bundled fallback — regenerate with scripts in repo (gen-catalog)
 window.CATALOG = {
-  "generated": "2026-12-19",
+  "generated": "2026-12-21",
   "apps": [
     {
       "dir": "amp",
@@ -1899,35 +1899,35 @@ window.CATALOG = {
       "dir": "tiny-time",
       "title": "Tiny Time",
       "id": "art.tarwin.tinytime",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "app": "Tiny Time.app",
       "category": "useful",
       "tagline": "A time tracker that lives in your menu bar, local only",
       "desc": "Start and stop a timer from the **menu bar**, or drop down a small popover to see your day and log time, and tear it off into its own window when you want it to stay. Track time against **clients, projects and tasks** with hourly rates, then open the dashboard for a weekly timesheet, **reports with charts**, a billing summary that applies each client's currency, discount, tax and payment terms, and CSV export. Idle detection, global shortcuts, light and dark, and any accent color. With no window open there's no web view running at all, so it uses about **26 MB**. Everything stays in one SQLite file on your Mac, with no account and nothing in the cloud. There's a [user guide](https://apps.tarwin.art/tiny-time/docs/).",
-      "dmg": "tiny-time-0.6.1-macos-arm64.dmg",
-      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.1/tiny-time-0.6.1-macos-arm64.dmg",
-      "bytes": 5119154,
+      "dmg": "tiny-time-0.6.2-macos-arm64.dmg",
+      "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.2/tiny-time-0.6.2-macos-arm64.dmg",
+      "bytes": 5119162,
       "size": "4.9 MB",
-      "sha256": "a3c5b163f3e175d56d72c7a2b69e8e93337b6709be2b8b1539f6fc0b4909148a",
+      "sha256": "76a26591a59bba90b8d676eed2afb2c4d873fa4134d77d471961f6624bd9d075",
       "screenshot": "https://apps.tarwin.art/tiny-time/shots/popover.webp",
       "icon": "https://raw.githubusercontent.com/tarwin/tinyjsapp-examples/main/shelf/src/frontend/icons/tiny-time.png",
       "readme": "https://apps.tarwin.art/tiny-time/",
       "mac": {
         "arm64": {
-          "version": "0.6.1",
-          "dmg": "tiny-time-0.6.1-macos-arm64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.1/tiny-time-0.6.1-macos-arm64.dmg",
-          "bytes": 5119154,
+          "version": "0.6.2",
+          "dmg": "tiny-time-0.6.2-macos-arm64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.2/tiny-time-0.6.2-macos-arm64.dmg",
+          "bytes": 5119162,
           "size": "4.9 MB",
-          "sha256": "a3c5b163f3e175d56d72c7a2b69e8e93337b6709be2b8b1539f6fc0b4909148a"
+          "sha256": "76a26591a59bba90b8d676eed2afb2c4d873fa4134d77d471961f6624bd9d075"
         },
         "x86_64": {
-          "version": "0.6.1",
-          "dmg": "tiny-time-0.6.1-macos-x86_64.dmg",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.1/tiny-time-0.6.1-macos-x86_64.dmg",
-          "bytes": 5406022,
+          "version": "0.6.2",
+          "dmg": "tiny-time-0.6.2-macos-x86_64.dmg",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.2/tiny-time-0.6.2-macos-x86_64.dmg",
+          "bytes": 5407126,
           "size": "5.2 MB",
-          "sha256": "4404cfef5d93994c6ce018ab1cc7bc26913cd2200c197a169cb7385451bd5abb"
+          "sha256": "f54ef648e9e310358564d786e1aff51be5be9994d55d4148cebd76a978de6742"
         }
       },
       "platforms": [
@@ -1936,32 +1936,32 @@ window.CATALOG = {
         "windows"
       ],
       "win": {
-        "version": "0.6.1",
-        "zip": "tiny-time-0.6.1-win.zip",
-        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.1/tiny-time-0.6.1-win.zip",
-        "bytes": 3913535,
-        "size": "3.7 MB",
-        "sha256": "be2e5d729583b67fb9f325335033d32a84606be20be27ed2e64d977973c12c16",
+        "version": "0.6.2",
+        "zip": "tiny-time-0.6.2-win.zip",
+        "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.2/tiny-time-0.6.2-win.zip",
+        "bytes": 4190957,
+        "size": "4.0 MB",
+        "sha256": "25c5a98da4415b8a6c96e6dce2b2dc60d43e6dbec48bfa1d10482d549d053826",
         "folder": "tiny-time",
         "exe": "tiny-time.exe"
       },
       "linux": {
-        "version": "0.6.1",
+        "version": "0.6.2",
         "folder": "tiny-time",
         "bin": "tiny-time",
         "arm64": {
-          "tarball": "tiny-time-0.6.1-linux-arm64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.1/tiny-time-0.6.1-linux-arm64.tar.gz",
-          "bytes": 5113404,
-          "size": "4.9 MB",
-          "sha256": "f6aa05e45d42efd02b8073144355d9683b4544d2df6506afdd4475dd885f73ab"
+          "tarball": "tiny-time-0.6.2-linux-arm64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.2/tiny-time-0.6.2-linux-arm64.tar.gz",
+          "bytes": 5482163,
+          "size": "5.2 MB",
+          "sha256": "f21e9d59e1dce0548816937f58ed9b6eccef27e26c2f3ded8a673caa6b1c0b66"
         },
         "x86_64": {
-          "tarball": "tiny-time-0.6.1-linux-x86_64.tar.gz",
-          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.1/tiny-time-0.6.1-linux-x86_64.tar.gz",
-          "bytes": 5226724,
-          "size": "5.0 MB",
-          "sha256": "72cdbfcee80c005d6604e16a0fd1fcfb4ae211ce034faeb09d0df8ad57d64bf0"
+          "tarball": "tiny-time-0.6.2-linux-x86_64.tar.gz",
+          "url": "https://github.com/tarwin/tinyjsapp-examples/releases/download/tiny-time-v0.6.2/tiny-time-0.6.2-linux-x86_64.tar.gz",
+          "bytes": 5613466,
+          "size": "5.4 MB",
+          "sha256": "0a8a2bb064a0ba7b09cb4b44e7cc8870c3bbb4728a42da505df4ef8953a070a2"
         }
       },
       "external": true
